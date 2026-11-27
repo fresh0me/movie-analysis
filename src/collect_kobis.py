@@ -1,7 +1,8 @@
+import os
 import requests
 import json
 
-API_KEY = "ebd97a43cbc4d4a6a255a48503376f66"
+API_KEY = os.environ["KOBIS_API_KEY"]
 
 url = (
     "https://kobis.or.kr/kobisopenapi/webservice/rest/"
