@@ -219,19 +219,20 @@ KOSIS에서 제공하는 전체 평균 관람 횟수입니다. 해당 문화활�
 
 ## 7. 프로젝트 구조
 
-```text
+```
 movie-analysis/
 ├── data/
-│   ├── raw/             # 기관별 원본 데이터
 │   └── processed/       # 전처리 및 통합 분석 데이터
 ├── src/                 # Python 전처리 코드
 ├── notebooks/           # Jupyter 탐색적 분석
-├── docs/                # 프로젝트 관련 문서
+├── dashboard.png        # Tableau 대시보드 미리보기
 ├── movie_analysis.twb   # Tableau 워크북
 ├── requirements.txt     # Python 의존성
+├── .gitignore
 └── README.md
 ```
 
 ## 8. Tableau 대시보드
 
 **[Tableau Public에서 대시보드 확인하기](https://public.tableau.com/app/profile/.80331050/viz/movie_analysis_17916983109910/20162025)**
+![영화관 관객 감소 분석 대시보드](./dashboard.png)
