@@ -15,7 +15,7 @@ kobis_yearly = (
     kobis
     .groupby("연도", as_index=False)
     .agg(
-        영화_관객수=("관객수", "sum"),
+        영화관_관객수=("관객수", "sum"),
         영화_매출액=("매출액", "sum")
     )
 )
@@ -26,7 +26,7 @@ print(kobis_yearly)
 # 실제 티켓 가격이 아니라 전체 영화 매출액을 전체 관객수로 나눈 값
 kobis_yearly["1인당_평균_영화매출"] = (
     kobis_yearly["영화_매출액"]
-    / kobis_yearly["영화_관객수"]
+    / kobis_yearly["영화관_관객수"]
 )
 
 # ================================
@@ -34,7 +34,7 @@ kobis_yearly["1인당_평균_영화매출"] = (
 # ================================
 
 kbo = pd.read_csv(
-    "data/raw/kbo/KBO_관중데이터.csv"
+    "data/raw/kbo/kbo_관중데이터.csv"
 )
 
 # -------------------------------
@@ -42,7 +42,7 @@ kbo = pd.read_csv(
 # -------------------------------
 
 culture = pd.read_csv(
-    "data/processed/kosis_culture.csv"
+    "data/processed/kosis_culture_count.csv"
 )
 
 # -------------------------------
